@@ -1,5 +1,3 @@
-# MFQEv2 Dataset
-
 For some video enhancement/restoration tasks, lossless reference videos are necessary.
 
 We open-source the dataset used in our [MFQEv2 paper](https://arxiv.org/abs/1902.09707), which includes 108 lossless YUV videos for training and 18 test videos recommended by [ITU-T](https://ieeexplore.ieee.org/document/6317156).
@@ -12,13 +10,13 @@ We open-source the dataset used in our [MFQEv2 paper](https://arxiv.org/abs/1902
 
 43.1 GB in total.
 
-## 2. Download Links
+## 2. Download Raw Videos
 
 [[DropBox]](https://www.dropbox.com/sh/d04222pwk36n05b/AAC9SJ1QypPt79MVUZMosLk5a?dl=0)
 
 or [[百度网盘 (key: mfqe)]](https://pan.baidu.com/s/1oBZf75bFGRanLmQQLAg4Ew)
 
-## 3. Unzip and Compress Videos
+## 3. Compress Videos
 
 We compress both training and test videos by [HM](https://hevc.hhi.fraunhofer.de/) 16.5 at low delay P (LDP) mode with QP=37. The video compression toolbox is provided at the dataset folder.
 
