@@ -56,7 +56,7 @@ MFQEv2_dataset/
 If you find this helpful, please star and cite:
 
 ```tex
-@article{Guan_2021,
+@article{2019xing,
 	doi = {10.1109/tpami.2019.2944806},
 	url = {https://doi.org/10.1109%2Ftpami.2019.2944806},
 	year = 2021,
