@@ -16,6 +16,8 @@ We open-source the dataset used in our [MFQEv2 paper](https://arxiv.org/abs/1902
 
 or [[百度网盘 (key: mfqe)]](https://pan.baidu.com/s/1oBZf75bFGRanLmQQLAg4Ew)
 
+**Warning** (2021-10-07): The Dropbox link is broken now. A specialized team from Dropbox is helping us to fix it. It may take 24 hours. Sorry for your inconvenience.
+
 ## 3. Compress Videos
 
 We compress both training and test videos by [HM](https://hevc.hhi.fraunhofer.de/) 16.5 at low delay P (LDP) mode with QP=37. The video compression toolbox is provided at the dataset folder.
