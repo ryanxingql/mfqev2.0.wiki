@@ -12,11 +12,11 @@ We open-source the dataset used in our [MFQEv2 paper](https://arxiv.org/abs/1902
 
 ## 2. Download Raw Videos
 
-[[DropBox]](https://www.dropbox.com/sh/d04222pwk36n05b/AAC9SJ1QypPt79MVUZMosLk5a?dl=0)
+[[DropBox]](https://www.dropbox.com/sh/j4g5jsip8o9sr3x/AABP481b_E30DtMLUTudVYJsa?dl=0)
+
+(2021-10-09 Note: I am still uploading files to this Dropbox link. The former link is broken. The uploading may take 48 hours)
 
 or [[百度网盘 (key: mfqe)]](https://pan.baidu.com/s/1oBZf75bFGRanLmQQLAg4Ew)
-
-**Warning** (2021-10-07): The Dropbox link is broken now. A specialized team from Dropbox is helping us to fix it. It may take 24 hours. Sorry for your inconvenience.
 
 ## 3. Compress Videos
 
