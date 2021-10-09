@@ -12,7 +12,7 @@ We open-source the dataset used in our [MFQEv2 paper](https://arxiv.org/abs/1902
 
 ## 2. Download Raw Videos
 
-[[DropBox]](https://www.dropbox.com/sh/j4g5jsip8o9sr3x/AABP481b_E30DtMLUTudVYJsa?dl=0)
+[[Dropbox]](https://www.dropbox.com/sh/j4g5jsip8o9sr3x/AABP481b_E30DtMLUTudVYJsa?dl=0)
 
 (2021-10-09 Note: I am still uploading files to this Dropbox link. The former link is broken. The uploading may take 48 hours)
 
