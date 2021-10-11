@@ -14,8 +14,6 @@ We open-source the dataset used in our [MFQEv2 paper](https://arxiv.org/abs/1902
 
 [[Dropbox]](https://www.dropbox.com/sh/j4g5jsip8o9sr3x/AABP481b_E30DtMLUTudVYJsa?dl=0)
 
-(2021-10-09 Note: I am still uploading files to this Dropbox link. The former link is broken. The uploading may take 48 hours)
-
 or [[百度网盘 (key: mfqe)]](https://pan.baidu.com/s/1oBZf75bFGRanLmQQLAg4Ew)
 
 ## 3. Compress Videos
