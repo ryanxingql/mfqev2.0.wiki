@@ -12,9 +12,7 @@ We open-source the dataset used in our [MFQEv2 paper](https://arxiv.org/abs/1902
 
 ## 2. Download Raw Videos
 
-[[Dropbox1]](https://www.dropbox.com/sh/tphdy1lmlpz7zq3/AABR4Qim-P-3xGtouWk6ohi5a?dl=0)
-
-[[Dropbox2]](https://www.dropbox.com/sh/j4g5jsip8o9sr3x/AABP481b_E30DtMLUTudVYJsa?dl=0)
+[[Dropbox]](https://www.dropbox.com/sh/tphdy1lmlpz7zq3/AABR4Qim-P-3xGtouWk6ohi5a?dl=0)
 
 or [[百度网盘 (key: mfqe)]](https://pan.baidu.com/s/1oBZf75bFGRanLmQQLAg4Ew)
 
