@@ -51,22 +51,4 @@ MFQEv2_dataset/
 3. Edit `option.yml` (e.g., `system: windows`).
 4. `python unzip_n_compress.py`
 
-## 4. Citation
-
-If you find this helpful, please star and cite:
-
-```tex
-@article{2019xing,
-	doi = {10.1109/tpami.2019.2944806},
-	url = {https://doi.org/10.1109%2Ftpami.2019.2944806},
-	year = 2021,
-	month = {mar},
-	publisher = {Institute of Electrical and Electronics Engineers ({IEEE})},
-	volume = {43},
-	number = {3},
-	pages = {949--963},
-	author = {Zhenyu Guan and Qunliang Xing and Mai Xu and Ren Yang and Tie Liu and Zulin Wang},
-	title = {{MFQE} 2.0: A New Approach for Multi-Frame Quality Enhancement on Compressed Video},
-	journal = {{IEEE} Transactions on Pattern Analysis and Machine Intelligence}
-}
-```
+If you find this dataset helpful, please cite our paper.
